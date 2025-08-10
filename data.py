@@ -1,6 +1,3 @@
-class Urls:
-    MAIN_PAGE = 'https://qa-scooter.praktikum-services.ru/'
-    DZEN_PAGE = 'https://dzen.ru/?yredirect=true'
 
 class OrderData:
     FIRST_ORDER = {
@@ -50,4 +47,3 @@ class QuestionsAndAnswers:
         (8, 'Я жизу за МКАДом, привезёте?',
             'Да, обязательно. Всем самокатов! И Москве, и Московской области.')
     ]
-

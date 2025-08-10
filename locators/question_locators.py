@@ -1,7 +1,7 @@
 from selenium.webdriver.common.by import By
 
 class QuestionLocator:
-    QUESTION =[By.XPATH, "(.//div[@class='accordion__button'])[{}]"]
-    ANSWER = [By.XPATH, "(.//div[@class='accordion__panel'])[{}]"]
-    QUESTION_LIST = [By.CLASS_NAME, "accordion"]
-    COOKIE_ACCEPT = (By.XPATH, ".//button[text()='да все привыкли']")
+    QUESTION = (By.XPATH, "(//*[contains(@class, 'accordion__button')])[{}]") 
+    ANSWER = (By.XPATH, "(//*[contains(@class, 'accordion__panel') and not(contains(@class, 'hidden'))])[{}]")  # Добавила проверку на видимость
+    QUESTION_LIST = (By.CSS_SELECTOR, ".accordion")  
+    COOKIE_ACCEPT = (By.XPATH, "//button[contains(text(), 'привыкли')]") 
