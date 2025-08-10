@@ -5,8 +5,8 @@ class OrderLocators:
     COOKIE_ACCEPT = (By.ID, "rcc-confirm-button")
 
    
-    ORDER_BUTTON_HEADER = (By.XPATH, "//button[contains(@class, 'Button_Button') and text()='Заказать']")  # Без изменений
-    ORDER_CENTER_BUTTON = (By.XPATH, "//button[contains(@class, 'Button_Middle') and text()='Заказать']")  # Без изменений
+    ORDER_BUTTON_HEADER = (By.XPATH, "//button[contains(@class, 'Button_Button') and text()='Заказать']")  
+    ORDER_CENTER_BUTTON = (By.XPATH, "//button[contains(@class, 'Button_Middle') and text()='Заказать']") 
 
     
     NAME = (By.XPATH, "//input[contains(@placeholder, 'Имя')]") 
